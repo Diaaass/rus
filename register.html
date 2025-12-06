@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register — Ukrainian Culture</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .glass {
+      backdrop-filter: blur(18px);
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center bg-gradient-to-br from-indigo-900 via-purple-900 to-pink-900">
+
+  <div class="glass p-8 rounded-2xl shadow-xl w-full max-w-md">
+    <h2 class="text-3xl font-bold mb-6 text-white text-center">Register</h2>
+
+    <form id="registerForm">
+      <input 
+        class="w-full p-3 rounded mb-4 bg-gray-800 text-white border border-gray-700 focus:outline-none focus:ring-2 focus:ring-purple-500" 
+        type="text" 
+        placeholder="Full Name"
+        required>
+      <input 
+        class="w-full p-3 rounded mb-4 bg-gray-800 text-white border border-gray-700 focus:outline-none focus:ring-2 focus:ring-purple-500" 
+        type="email" 
+        placeholder="Email"
+        required>
+      <input 
+        class="w-full p-3 rounded mb-4 bg-gray-800 text-white border border-gray-700 focus:outline-none focus:ring-2 focus:ring-purple-500" 
+        type="password" 
+        placeholder="Password"
+        required
+        minlength="6">
+
+      <button type="submit" class="w-full py-3 bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-700 hover:to-emerald-700 rounded-lg text-white font-semibold transition transform hover:scale-105">
+        Create Account
+      </button>
+    </form>
+
+    <p class="mt-4 text-center text-gray-400">
+      Already registered? <a href="login.html" class="text-purple-400 hover:text-purple-300 transition">Login</a>
+    </p>
+  </div>
+
+  <script src="js/database.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
